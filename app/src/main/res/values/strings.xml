@@ -14,5 +14,5 @@
     <string name="button_text">Say Hello</string>
     <string name="toast_text">Hello from the Multi-Language Support App!</string>
     <string name="quote_text">“To have another language is to possess a second soul.”</string>
-    <string name="quote_author">— Charlemagne</string>
+    <string name="quote_author">— git remote set-url origin https://github.com/AshokKumarReddy555/multilanguage-model.gitCharlemagne</string>
 </resources>
